@@ -1,0 +1,41 @@
+<h2>Bienvenue a logs</h2>
+<div id="logs">
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Combination Attempt</th>
+                <th>Result</th>
+                <th>Associated User</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for attempt in attempts %}
+                <tr>
+                    <td>{{attempt.combination}}</td>
+                    <td>
+                        {% if attempt.success == true %}
+                            Unlocked
+                        {% else %}
+                            Locked
+                        {% endif %}
+                    </td>
+                    <td>
+                        {% if attempt.user != null %}
+                            {{attempt.user}}
+                        {% else %}
+                            None
+                        {% endif %}
+                    </td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+<div>
+    <form action="{{url_for('home')}}" method="GET">
+    <button>
+        return
+    </button>
+    </form>
+</div>
+

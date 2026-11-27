@@ -1,0 +1,107 @@
+{
+    "users": [
+        {
+            "user": "Jay",
+            "password": "1379"
+        },
+        {
+            "user": "bob",
+            "password": "200109"
+        },
+        {
+            "user": "admin",
+            "password": "123456"
+        },
+        {
+            "user": "john",
+            "password": "1234"
+        }
+    ],
+    "attempts": [
+        {
+            "combination": "1111",
+            "success": false,
+            "user": null
+        },
+        {
+            "combination": "1379",
+            "success": true,
+            "user": "Jay"
+        },
+        {
+            "combination": "444444",
+            "success": false,
+            "user": null
+        },
+        {
+            "combination": "444444",
+            "success": false,
+            "user": null
+        },
+        {
+            "combination": "1234",
+            "success": true,
+            "user": "john"
+        },
+        {
+            "combination": "1111",
+            "success": false,
+            "user": null
+        },
+        {
+            "combination": "1234",
+            "success": true,
+            "user": "john"
+        },
+        {
+            "combination": "123456",
+            "success": true,
+            "user": "admin"
+        },
+        {
+            "combination": "11111",
+            "success": false,
+            "user": null
+        },
+        {
+            "combination": "1234",
+            "success": true,
+            "user": "john"
+        },
+        {
+            "combination": "1234",
+            "success": true,
+            "user": "john"
+        },
+        {
+            "combination": "1234",
+            "success": true,
+            "user": "john"
+        },
+        {
+            "combination": "12345",
+            "success": false,
+            "user": null
+        },
+        {
+            "combination": "12345",
+            "success": false,
+            "user": null
+        },
+        {
+            "combination": "123456",
+            "success": true,
+            "user": "admin"
+        },
+        {
+            "combination": "1234",
+            "success": true,
+            "user": "john"
+        },
+        {
+            "combination": "1234",
+            "success": true,
+            "user": "john"
+        }
+    ]
+}

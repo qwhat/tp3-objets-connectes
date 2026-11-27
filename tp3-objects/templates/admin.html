@@ -1,0 +1,41 @@
+<h2>Bienvenue a administration</h2>
+<div id="users">
+    <table border="1">
+        <thead>
+            <tr>
+                <th>User</th>
+                <th>Combination</th>
+                <th>Removal</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for user in users %}
+                <tr>
+                    <td>{{user.user}}</td>
+                    <td>{{user.password}}</td>
+                    <td>
+                        <form action="{{url_for('remove_user', username=user.user)}}" method="POST">
+                            <button type="submit">Remove User</button>
+                        </form>
+                    </td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+<div>
+    <form action="{{url_for('add_user')}}" method="POST">
+        <label for="username">User</label>
+        <input id="username" name="username" type="text" minlength="4" maxlength="20" required>
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" minlength="4" maxlength="6" inputmode="numeric" pattern="[0-9]*" required>
+        <button type="submit">Add User</button>   
+    </form>
+</div>
+<div>
+    <form action="{{url_for('home')}}" method="GET">
+    <button>
+        return
+    </button>
+    </form>
+</div>
